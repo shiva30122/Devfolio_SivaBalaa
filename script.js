@@ -171,7 +171,8 @@ const projectSounds = {
   fpsShooter: { file: './assets/Audio/Win.mp3', volume: 0.1 },
   puzzle2d: { file: './assets/Audio/Win.mp3', volume: 0.1 },
   apexWarriors: { file: './assets/Audio/Win.mp3', volume: 0.1 },
-  vegCal: { file: './assets/Audio/Win.mp3', volume: 0.1 }
+  vegCal: { file: './assets/Audio/Win.mp3', volume: 0.1 },
+  shopBilling: { file: './assets/Audio/Win.mp3', volume: 0.1 }
 };
 
 function playProjectSound(key) {
@@ -246,10 +247,52 @@ This phase solidifies ShopCalculator as a professional tool, bridging the gap be
       // PHASE 3 - LATEST
 
     ]
+  },
+  shopBilling: {
+    phases: [
+      {
+        title: "ShopBilling - Phase 1 : React + Electron + MCP AI Engine",
+        description: `<h3>An AI-powered desktop billing application built with React, Electron, and a local MCP Server for intelligent shop management.</h3><br>
+<h4>Tech Stack:</h4><br>
+<strong>Frontend:</strong> React 19 (JSX), Vite, React Router — Single-page app with Dashboard, Billing, Products, Bills History, Reports, and Settings modules.<br>
+<strong>Desktop Shell:</strong> Electron 43 — Context-isolated preload bridge, native file dialogs, printer detection, and PDF bill export.<br>
+<strong>Database:</strong> SQLite via better-sqlite3 — Local-first architecture with tables for products, tags, transactions, bills, incoming goods, waste, and users.<br>
+<strong>AI Engine (MCP Server):</strong> Custom-built MCP (Model Context Protocol) server on <strong>localhost:4321</strong> — exposes 40+ tools for full CRUD, billing flow simulation, profit reports, top-selling analysis, date-range queries, low-stock notifications, and waste tracking.<br><br>
+
+<h4>Architecture Highlights:</h4><br>
+<strong>IPC Bridge:</strong> All DB operations go through Electron IPC (contextBridge) — no direct DB access from renderer. Secure, clean separation.<br>
+<strong>MCP Billing Flow:</strong> AI can simulate the entire billing workflow — type in search bar, arrow through filtered products, lock a product, set quantity, add to cart, preview bill, and generate a real bill in the database. Each step is a discrete tool call.<br>
+<strong>Bill Modification:</strong> Modified bills restore parent stock before deducting new quantities — full audit trail with parentBillId linking.<br>
+<strong>Profit Tracking:</strong> Auto-calculated profit per product using incoming rate vs selling rate, with waste loss factored in. Date-range filtered reports for today, week, month, year.<br>
+<strong>Data Portability:</strong> Built-in backup/restore (.db file dialog), CSV export for all tables.<br><br>
+
+<h4>Key Pages:</h4><br>
+<strong>Dashboard:</strong> KPI cards (total products, today's sales, total bills), top-selling products, daily sales chart.<br>
+<strong>Billing:</strong> Product search with arrow-key lock, quantity input, cart preview, bill generation + PDF export.<br>
+<strong>Products Manager:</strong> CRUD with image picker, tag filtering, inline stock updates, reorder via drag.<br>
+<strong>Bills History:</strong> All past bills with modify/delete actions (stock-aware modifications).<br>
+<strong>Reports:</strong> Profit & loss per product/overall, date-range filtered, top-selling, incoming goods report, waste report.<br>
+<strong>Settings:</strong> Shop name, address, contact, bill footer, and other config (stored in settings table).<br><br>
+
+<h4>Desktop Features:</h4><br>
+- Native Windows installer via electron-builder (NSIS, ~60MB installer)<br>
+- Local-first — no cloud dependency, all data stays on-device<br>
+- Printer detection and PDF bill generation with A4 formatted template<br>
+- Product image storage in app userData directory with base64 rendering<br>
+- Low stock product notifications with threshold-based alerts<br>
+- Multi-user support with login/session management<br><br>
+
+<h4>Build & Deploy:</h4><br>
+<code>npm run dev</code> — Concurrent Vite dev server + Electron window<br>
+<code>npm run dist:win</code> — Production build + Windows installer<br><br>
+
+<h4>Development Status:</h4><br>
+<strong>Version 1.0.0</strong> — Fully functional desktop release. Published under <strong>SharMi Inc.</strong>`,
+        videoSrc: 'https://youtu.be/W_7Gy0XdFcE',
+        backgroundImage: './assets/Images/shopbilling.png'
+      }
+    ]
   }
-  // TO ADD NEW PROJECT:
-  // 1. Add key (e.g., 'newProject': { phases: [...] })
-  // 2. Add phase objects with unique title, description, videoSrc.
 };
 
 let currentProjectKey = null;
@@ -456,7 +499,8 @@ function openNewOverlay(title, description, videoSrc, backgroundImage, event, sh
         'FPS (3D, Unity)': 'project-fps-shooter',
         '2D Puzzle Game (Unity)': 'project-2d-puzzle',
         'Multiplayer Android Game Apex Warriors (Godot 4)': 'project-apex-warriors',
-        'VegCal - Dynamic Vegetable Calculator': 'project-vegcal'
+        'VegCal - Dynamic Vegetable Calculator': 'project-vegcal',
+        'ShopBilling - Phase 1 : React + Electron + MCP AI Engine': 'project-shopbilling'
       };
 
       // Fallback: search for ID if possible or use title-based key
