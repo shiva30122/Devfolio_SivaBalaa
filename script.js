@@ -1827,8 +1827,8 @@ function handlePdfAction(pdfUrl, filename) {
 // ===============================================
 // LIVE COUNTERS – REAL-TIME EXPERIENCE DURATION
 // ===============================================
-function calcDuration(startDate) {
-  const now = new Date();
+function calcDuration(startDate, endDate) {
+  const now = endDate || new Date();
   let years = now.getFullYear() - startDate.getFullYear();
   let months = now.getMonth() - startDate.getMonth();
   let days = now.getDate() - startDate.getDate();
@@ -1879,7 +1879,7 @@ function updateCounters() {
     proExpEl.innerHTML = formatDuration(calcDuration(new Date(2024, 8, 1)));
   }
   if (codeVEl) {
-    codeVEl.innerHTML = formatDuration(calcDuration(new Date(2026, 0, 1)));
+    codeVEl.innerHTML = formatDuration(calcDuration(new Date(2026, 0, 1), new Date(2026, 7, 1)));
   }
 }
 
