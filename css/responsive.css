@@ -28,6 +28,11 @@
   .hero__photo .chip { font-size: 0.72rem; padding: 6px 10px; }
   .hero__photo .chip--exp { bottom: 14px; left: -6px; }
   .hero__photo .chip--edu { top: 14px; right: -6px; }
+  .tech-badge { width: 44px; height: 44px; border-radius: 12px; padding: 9px; }
+  .tech-badge--unity { top: -6px; left: -24px; }
+  .tech-badge--unreal { top: 40%; right: -54px; }
+  .tech-badge--code { bottom: 30%; left: -52px; }
+  .tech-badge--teach { bottom: -8px; right: -14px; }
 
   .stats { grid-template-columns: 1fr; gap: 12px; }
   .timeline::before { left: 12px; }

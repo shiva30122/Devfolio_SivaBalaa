@@ -144,7 +144,7 @@ function renderExperience() {
       ? '<a href="' + esc(job.companyUrl) + '" target="_blank" rel="noopener">' + esc(job.company) + "</a>"
       : esc(job.company);
     return '<div class="tl-item reveal" data-delay="' + (i % 3) + '">' +
-      '<div class="tl-dot"></div>' +
+      '<div class="tl-dot' + (job.badgeClass === "green" ? " tl-dot--active" : "") + '"></div>' +
       '<div class="card tl-card">' +
         '<div class="tl-card__head">' +
           '<div><h3 class="tl-card__role">' + esc(job.role) + '</h3>' +
@@ -232,6 +232,7 @@ function renderTeaching() {
       '<div class="org">' + esc(t.org) + "</div>" +
       '<div style="color:var(--faint);font-size:.84rem;font-family:var(--font-mono);">' + esc(t.meta) + "</div>" +
       "<ul>" + t.bullets.map(b => "<li>" + b + "</li>").join("") + "</ul>" +
+      (t.tags ? '<div class="tl-tags">' + t.tags.map(tg => '<span class="tag tag--accent">' + esc(tg) + "</span>").join("") + "</div>" : "") +
     "</div>").join("");
   const out = $("#teaching-outcomes");
   if (out) {
@@ -302,7 +303,9 @@ function renderContact() {
     wrap.innerHTML = CONTACTS.map(c =>
       '<a class="card contact-card reveal" href="' + (c.href || "#contact") + '"' + (c.href && c.href.startsWith("http") ? ' target="_blank" rel="noopener"' : "") + ">" +
         '<span class="ico">' + c.icon + "</span>" +
-        '<span><span class="lbl">' + esc(c.label) + '</span><br><span class="val">' + esc(c.value) + "</span></span>" +
+        '<span><span class="lbl">' + esc(c.label) + (c.preferred ? ' <span class="contact-badge">Preferred</span>' : "") + '</span><br><span class="val">' + esc(c.value) + "</span>" +
+        (c.note ? '<span class="contact-note">' + esc(c.note) + "</span>" : "") +
+      "</span>" +
       "</a>").join("");
   }
   const socials = $("#hero-socials");

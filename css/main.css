@@ -200,7 +200,37 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
   position: absolute; display: flex; align-items: center; gap: 8px;
   background: var(--surface); border: 1px solid var(--border-strong); border-radius: 999px;
   padding: 8px 14px; font-size: 0.8rem; color: var(--text);
-  box-shadow: var(--shadow); animation: floaty 5s 0.8s ease-in-out infinite;
+  box-shadow: var(--shadow); white-space: nowrap; z-index: 2;
+  animation: floaty 5s 0.8s ease-in-out infinite;
+}
+
+/* Floating tech logos around the profile photo */
+.hero__tech-badges { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.photo-ring { position: relative; z-index: 1; }
+.tech-badge {
+  position: absolute; z-index: 0;
+  width: 60px; height: 60px; border-radius: 16px; padding: 12px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(17, 26, 46, 0.85); border: 1px solid var(--border-strong);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.5);
+  opacity: 0;
+  animation: badgeIn 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) forwards, floatBadge 5s ease-in-out 1.4s infinite;
+}
+.tech-badge img, .tech-badge svg { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+.tech-badge--unity { top: 0; left: -46px; animation-delay: 0.25s, 1.7s; }
+.tech-badge--unreal { top: 42%; right: -92px; animation-delay: 0.45s, 2.3s; }
+.tech-badge--code { bottom: 32%; left: -90px; animation-delay: 0.65s, 1.9s; }
+.tech-badge--teach { bottom: -14px; right: -28px; animation-delay: 0.85s, 2.6s; }
+
+@keyframes badgeIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.6); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes floatBadge {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
 }
 .hero__photo .chip--exp { bottom: 24px; left: -30px; }
 .hero__photo .chip--edu { top: 26px; right: -26px; }
@@ -256,6 +286,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .tl-item:last-child { margin-bottom: 0; }
 .tl-dot { position: absolute; left: 0; top: 26px; width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.12); }
 .tl-dot::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.tl-dot--active { border-color: var(--green); box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.15); }
+.tl-dot--active::after { background: var(--green); }
 
 .tl-card { padding: 24px 26px; }
 .tl-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 6px; }
@@ -379,15 +411,15 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .vision-text .sharmi { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-weight: 700; font-family: var(--font-head); }
 
 /* ---------- Setup ---------- */
-.setup-grid { display: grid; grid-template-columns: minmax(0, 460px) 1fr; gap: 30px; align-items: center; }
+.setup-grid { display: grid; grid-template-columns: minmax(0, 460px) 1fr; column-gap: 10%; row-gap: 30px; align-items: center; }
 .setup-img-wrap { position: relative; cursor: zoom-in; width: min(100%, 520px); margin: 0 auto; }
 .setup-img-wrap img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border); transition: transform 0.3s ease; }
 .setup-img-wrap:hover img { transform: scale(1.02); }
 .zoom-hint { position: absolute; bottom: 12px; right: 12px; font-size: 0.72rem; font-family: var(--font-mono); color: var(--text); background: rgba(10, 15, 30, 0.85); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; pointer-events: none; }
-.specs { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.specs { display: flex; flex-direction: column; gap: 12px; align-items: center; margin-top: 42px; }
 .spec { display: flex; align-items: center; gap: 14px; width: fit-content; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 18px; transition: border-color 0.2s ease, transform 0.2s ease; }
 .spec:hover { border-color: var(--border-strong); transform: translateX(6px); }
-.spec__label { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent); letter-spacing: 0.12em; width: 52px; }
+.spec__label { font-family: var(--font-mono); font-size: 1rem; color: var(--accent); letter-spacing: 0.1em; width: 72px; }
 .spec__value { color: var(--text); font-weight: 500; font-size: 1.02rem; }
 
 /* ---------- Contact ---------- */
@@ -395,6 +427,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .contact-card { display: flex; align-items: center; gap: 16px; padding: 20px 22px; }
 .contact-card .ico { width: 46px; height: 46px; border-radius: 12px; background: rgba(34, 211, 238, 0.1); border: 1px solid rgba(34, 211, 238, 0.25); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
 .contact-card .lbl { font-size: 0.76rem; color: var(--faint); text-transform: uppercase; letter-spacing: 0.1em; font-family: var(--font-mono); }
+.contact-badge { display: inline-block; margin-left: 8px; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); border: 1px solid rgba(52, 211, 153, 0.4); background: rgba(52, 211, 153, 0.08); padding: 2px 8px; border-radius: 999px; vertical-align: middle; }
+.contact-note { display: block; margin-top: 3px; font-size: 0.78rem; color: var(--faint); font-style: italic; line-height: 1.4; }
 .contact-card .val { color: var(--text); font-weight: 600; font-size: 0.98rem; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .contact-card .val a { color: var(--text); }
 .contact-card .val a:hover { color: var(--accent); }
@@ -411,7 +445,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 }
 .cta-banner > * { position: relative; z-index: 1; }
 .cta-banner h2 { font-size: clamp(1.5rem, 3.4vw, 2.2rem); margin-bottom: 10px; }
-.cta-banner p { color: var(--muted); max-width: 520px; margin: 0 auto 26px; }
+.cta-banner p { color: var(--text); max-width: 560px; margin: 0 auto 26px; }
 .cta-banner .btn-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
 /* ---------- Footer ---------- */

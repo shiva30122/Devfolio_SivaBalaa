@@ -8,11 +8,11 @@
 const PROFILE = {
   name: "Siva Balaa",
   firstName: "Siva",
-  roles: ["Game Developer", "Application Developer", "Online Educator", "Founder & CEO"],
+  roles: ["Game Developer", "Application Developer", "Online Educator", "SharMi Inc Games Founder & CEO"],
   pitch: "I build games, applications and software with clean architecture, and I teach others to do the same. From Unity game systems to React/Electron desktop apps and AI-driven workflows, I design the logic first, then ship it fast.",
   photo: "./assets/Profile.png",
   resume: "./SivaResumeNew.pdf",
-  location: "India, Remote",
+  location: "India, Chennai & Remote",
   education: "BCA, Bachelor of Computer Applications"
 };
 
@@ -26,10 +26,10 @@ const SOCIALS = [
 ];
 
 const CONTACTS = [
-  { label: "Email", value: "sivabalaa8@gmail.com", href: "mailto:sivabalaa8@gmail.com", icon: "✉️" },
-  { label: "Phone", value: "+91 80155 23335", href: "tel:+918015523335", icon: "📞" },
-  { label: "WhatsApp", value: "+91 94445 46017", href: "https://wa.me/919444546017", icon: "💬" },
-  { label: "Location", value: "India, Remote", href: null, icon: "📍" }
+  { label: "Email", value: "sivabalaa8@gmail.com", href: "mailto:sivabalaa8@gmail.com", icon: "✉️", note: "Great for detailed messages" },
+  { label: "Phone", value: "+91 80155 23335", href: "tel:+918015523335", icon: "📞", note: "May miss regular calls due to network connectivity, WhatsApp is faster" },
+  { label: "WhatsApp", value: "+91 94445 46017", href: "https://wa.me/919444546017", icon: "💬", preferred: true, note: "Message or call, preferred for fast replies" },
+  { label: "Location", value: "India, Chennai & Remote", href: null, icon: "📍" }
 ];
 
 /* ---------- Live experience counters ----------
@@ -93,20 +93,20 @@ const EXPERIENCE = [
   },
   {
     id: "sharmi",
-    role: "Founder & CEO",
+    role: "SharMi Inc Games Founder & CEO",
     company: "SharMi Inc (Independent Studio)",
     companyMeta: "INDIA",
-    badgeClass: "plain",
+    badgeClass: "green",
     /* TODO: exact dates of the 12-student batch from Siva, currently placeholder */
     dates: "2025",
     logo: null,
     companyUrl: null,
     bullets: [
-      "Founded SharMi Inc, an independent studio focused on games, applications and software development.",
+      "Founded SharMi Inc Games, an independent studio focused on games, applications and software development.",
       "Built a Unity Game Development internship after college juniors asked for practical technical training, the class grew from 1 to 3 students to 12 college students.",
       "Taught engine fundamentals, C# logic and project workflow, students progressed from zero to building their own games and software.",
       "Mentored real project work: debugging, iteration and deployment, emphasizing problem-solving over tool dependence.",
-      "Professional ethics: no separate coaching center, student details never shared, NDA respected."
+      "Professional ethics: no separate coaching center, student details never shared, NDA respected, works alongside other teaching companies including Revival Mastery."
     ],
     achievements: [
       "Trained 12 college students who can now create games, applications and software independently.",
@@ -322,7 +322,7 @@ const PROJECTS = [
     id: "shopbilling",
     title: "ShopBilling",
     category: "personal",
-    company: "SharMi Inc",
+    company: "SharMi Inc Games",
     status: "Published v1.0.0",
     statusClass: "published",
     image: "./assets/Images/shopbilling.png",
@@ -354,14 +354,14 @@ const PROJECTS = [
 <li>Printer detection and PDF bill generation with A4 formatted template.</li>
 <li>Low-stock notifications and multi-user login/session management.</li>
 </ul>
-<p><strong>Status:</strong> Version 1.0.0, fully functional desktop release. Published under <strong>SharMi Inc.</strong></p>`,
+<p><strong>Status:</strong> Version 1.0.0, fully functional desktop release. Published under <strong>SharMi Inc Games.</strong></p>`,
     links: []
   },
   {
     id: "shopcalculator",
     title: "ShopCalculator",
     category: "personal",
-    company: "SharMi Inc",
+    company: "SharMi Inc Games",
     status: "Pre-Launch, Completed",
     statusClass: "published",
     image: "./assets/Images/Shopcalculator.png",
@@ -393,7 +393,7 @@ const PROJECTS = [
         details: `<h3>ShopCalculator (Phase 2: Production-Ready)</h3>
 <p>Phase 2 marks the comprehensive upgrade of ShopCalculator into a production-ready utility, featuring advanced data management, security, and monetization.</p>
 <h4>Production Status</h4>
-<p>Core development cycle completed; currently in the <strong>Pre-Launch Stage</strong>, readying for upload and release on the <strong>Google Play Store under SharMi Inc</strong>.</p>
+<p>Core development cycle completed; currently in the <strong>Pre-Launch Stage</strong>, readying for upload and release on the <strong>Google Play Store under SharMi Inc Games</strong>.</p>
 <h4>Newly Implemented Features</h4>
 <ul>
 <li><strong>Cloud Save:</strong> ensures data persistence and prevents loss of critical shop records.</li>
@@ -591,21 +591,23 @@ const TEACHING = [
       "Professional online teacher delivering structured, one-to-one and small-group classes.",
       "Deliver subject / skill coaching with prepared material and supervised homework.",
       "Follow a structured curriculum and policies with fully professional conduct.",
-      "Keep teaching inclusive, culturally sensitive and privacy-respecting."
-    ]
+      "Keep teaching inclusive, culturally sensitive and privacy-respecting.",
+      "Teach game engines and programming languages: Unity, Unreal Engine, Godot, C#, C++, GD Script, Python, and any programming language you need."
+    ],
+    tags: ["Unity", "Unreal Engine", "Godot", "C#", "C++", "GD Script", "Python", "Any Programming Language"]
   },
   {
     badge: "Founder & CEO",
     title: "Founder & Instructor",
-    org: "SharMi Inc (Independent Studio)",
+    org: "SharMi Inc Games",
     meta: "India (Games, Apps & Software)",
     bullets: [
-      "Founded SharMi Inc, an independent studio focused on creating and launching games, apps and software.",
+      "Founded SharMi Inc Games, an independent studio focused on creating and launching games, apps and software.",
       "The internship started when college juniors asked for practical, technical game development training, so I built a hands-on Unity internship covering the full fundamentals.",
       "The class began with 1 to 3 students and grew to 12 in the room, all college students, plus 1 school student.",
       "Everyone learned to build games from scratch, and the students have already made 7 games and software projects together.",
       "Some students are now capable of building games and software independently.",
-      "Professional ethics: I do not run a separate coaching center, I never share any student details, and I work alongside other teachers respecting their students and NDA agreements.",
+      "Professional ethics: I do not run a separate coaching center, I never share any student details, and I work alongside other teachers and teaching companies, including Revival Mastery, the online teaching platform I currently teach on, respecting their students and NDA agreements.",
       "Note: my schedule is very busy right now, so some of my own projects are still in progress and not yet published."
     ]
   }
@@ -641,8 +643,8 @@ const SERVICES = [
   {
     icon: "🧑‍🏫",
     title: "Teaching & Mentorship Coding",
-    desc: "One-to-one coaching or teaching multiple students at the same time. Lessons adapt to each student's age and level. Professional ethics always: I do not run a separate coaching center, I never share student details, and I respect NDA agreements. I can teach any programming language, a programming language is like a spoken language, the words and the way of speaking change but the meaning stays the same, so I teach the logic behind them all.",
-    tags: ["1-on-1", "Batch Teaching", "Age-Adapted", "Any Language", "Professional Ethics"]
+    desc: "One-to-one coaching or teaching multiple students at the same time. Lessons adapt to each student's age and level. Professional ethics always: I do not run a separate coaching center, I never share student details, I respect NDA agreements, and I work alongside other teaching companies, including the online teaching platform Revival Mastery that I currently teach on. I can teach any programming language, a programming language is like a spoken language, the words and the way of speaking change but the meaning stays the same, so I teach the logic behind them all.",
+    tags: ["1-on-1", "Batch Teaching", "Age-Adapted", "English", "Professional Ethics"]
   }
 ];
 
@@ -671,7 +673,7 @@ const FUTURE_VISION = {
   quote: "I fell in love at first sight… but for her I proposed to another girl… then I finally knew what love meant…",
   tagline: "Suspense, emotion, and a story that stays with you.",
   note: "Devs, if you see this, let's talk! I can share the full story in an interview or a call.",
-  brand: "SharMi Inc."
+  brand: "SharMi Inc Games."
 };
 
 /* ---------- PC Setup ---------- */
@@ -690,7 +692,7 @@ const ABOUT = {
   paragraphs: [
     "I am a passionate <strong>Unity Developer</strong> who believes that great games are built on solid logic, not just tools.",
     "My career took a defining turn after a technical interview where I realized I had become too reliant on AI. That moment was my wake-up call: I went back, rebuilt my fundamentals, and re-learned the core logic behind everything I write. Today I work with AI as a force multiplier, but I own the architecture, the decisions, and the code.",
-    "Beyond game development, I build <strong>applications and software</strong>, from Android apps to React/Electron desktop tools with AI engines. I also <strong>teach</strong>: I founded <strong>SharMi Inc</strong>, where I designed and ran a Unity internship that trained <strong>12 college students</strong> to build games, apps and software on their own, and I currently teach online classes. Right now I am also <strong>mastering Unreal Engine</strong> to expand my toolkit.",
+    "Beyond game development, I build <strong>applications and software</strong>, from Android apps to React/Electron desktop tools with AI engines. I also <strong>teach</strong>: I founded <strong>SharMi Inc Games</strong>, where I designed and ran a Unity internship that trained <strong>12 college students</strong> to build games, apps and software on their own, and I currently teach online classes. Right now I am also <strong>mastering Unreal Engine</strong> to expand my toolkit.",
     "My focus: clean architecture, fast iteration, real problem-solving, and passing that mindset on to the next generation of developers."
   ]
 };
