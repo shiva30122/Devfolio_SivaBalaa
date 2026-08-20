@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO & Page Title -->
+  <title>Siva Balaa | Game Developer, Application Developer & Online Educator</title>
+  <meta name="description"
+    content="Portfolio of Siva Balaa, Game Developer (Unity, Godot, Unreal), Application Developer (React, Electron, Android), Online Educator and Founder & CEO of SharMi Inc. Built games, apps and software with clean architecture." />
+  <meta name="author" content="Siva Balaa" />
+  <link rel="canonical" href="https://devfolio-sivabalaa.vercel.app/index.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Siva Balaa, Game Developer, Application Developer & Educator" />
+  <meta property="og:description"
+    content="Unity | Godot | Unreal | C# | React | Electron | Azure | REST APIs | Android | Online Educator | Founder & CEO of SharMi Inc" />
+  <meta property="og:image" content="https://devfolio-sivabalaa.vercel.app/assets/Profile.png" />
+  <meta property="og:url" content="https://devfolio-sivabalaa.vercel.app/index.html" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Siva Balaa, Game Developer, Application Developer & Educator" />
+  <meta name="twitter:description"
+    content="Games, apps, software and teaching, Unity, Godot, React, Azure, Android. Founder & CEO of SharMi Inc." />
+  <meta name="twitter:image" content="https://devfolio-sivabalaa.vercel.app/assets/Profile.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="./assets/Profile.png" type="image/png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Structured data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Siva Balaa",
+    "url": "https://devfolio-sivabalaa.vercel.app/index.html",
+    "image": "https://devfolio-sivabalaa.vercel.app/assets/Profile.png",
+    "jobTitle": "Game Developer, Application Developer & Online Educator",
+    "knowsAbout": ["Unity", "Godot", "Unreal Engine", "C#", "React", "Electron", "Microsoft Azure", "REST APIs", "Android", "Online Teaching"],
+    "sameAs": [
+      "https://www.linkedin.com/in/siva-balaa-a770b020b",
+      "https://github.com/shiva30122",
+      "https://www.instagram.com/shar_m_i",
+      "https://www.youtube.com/@SharMi_Plays_X_Dev"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- ================= NAV ================= -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand"><span class="dot"></span>Siva<em>Balaa</em></a>
+      <div class="nav__links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn btn--primary btn--sm nav__cta" href="SivaResumeNew.pdf" download="Siva_Balaa_Resume.pdf">Download Resume</a>
+      <button class="nav__burger" id="nav-burger" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#skills">Skills</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn--primary" href="SivaResumeNew.pdf" download="Siva_Balaa_Resume.pdf">Download Resume</a>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="home">
+    <div class="hero__bg">
+      <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__glow"></div>
+      <div class="hero__glow--2"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="hero__hello">Hello, I'm</p>
+        <h1 class="hero__name">Siva Balaa</h1>
+        <div class="hero__role"><span id="typewriter"></span><span class="caret" aria-hidden="true"></span></div>
+        <p class="hero__pitch" id="hero-pitch"></p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="SivaResumeNew.pdf" download="Siva_Balaa_Resume.pdf">⬇ Download Resume</a>
+          <a class="btn btn--ghost" href="#contact">Contact Info</a>
+        </div>
+        <div class="hero__socials" id="hero-socials"></div>
+      </div>
+
+      <div class="hero__photo">
+        <div class="photo-ring">
+          <img src="./assets/Profile.png" alt="Siva Balaa" width="300" height="300" />
+        </div>
+        <div class="chip chip--exp"><span class="dot"></span>4+ Years Building</div>
+        <div class="chip chip--edu">BCA Graduate</div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="mouse"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Get To Know More</span>
+          <h2 class="section__title">About Me</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__photo reveal">
+            <div class="photo-ring">
+              <img src="./assets/Profile.png" alt="Portrait of Siva Balaa" loading="lazy" />
+            </div>
+          </div>
+          <div class="about__text reveal" data-delay="1" id="about-text"></div>
+        </div>
+        <div class="stats" id="counters"></div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience" style="background: var(--bg-2);">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Career Path</span>
+          <h2 class="section__title">Work Experience</h2>
+          <p class="section__sub">Professional roles, game development, online teaching, and building my own studio.</p>
+        </div>
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Browse My Work</span>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__sub">Games, applications and software, professional and personal builds.</p>
+        </div>
+        <div class="filters reveal" id="project-filters"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">What I Offer</span>
+          <h2 class="section__title">Services</h2>
+          <p class="section__sub">Game development, production and teaching — delivered exactly the way you need it.</p>
+          <p class="section__sub" style="margin-top: 8px;">💼 Flexible engagement: work plans, scope and timelines are adapted as per each client's needs. Client availability is always preferred.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills" style="background: var(--bg-2);">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Explore My</span>
+          <h2 class="section__title">Skills</h2>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TEACHING ================= -->
+    <section class="section" id="teaching">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Beyond Code</span>
+          <h2 class="section__title">Teaching &amp; Mentorship Coding</h2>
+          <p class="section__sub">I teach what I build, online coaching and a hands-on Unity internship for college students.</p>
+        </div>
+        <div class="teaching-grid" id="teaching-grid"></div>
+        <div class="teaching-outcome" id="teaching-outcomes"></div>
+      </div>
+    </section>
+
+    <!-- ================= WORK STYLE ================= -->
+    <section class="section" id="work-style" style="background: var(--bg-2);">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">My Approach</span>
+          <h2 class="section__title">How I Work</h2>
+        </div>
+        <div class="ws-grid" id="ws-cards"></div>
+        <div class="card reveal ws-text" id="ws-text" style="padding:30px 32px;"></div>
+      </div>
+    </section>
+
+    <!-- ================= FUTURE VISION ================= -->
+    <section class="section" id="vision">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">My Dream</span>
+          <h2 class="section__title">Future Vision</h2>
+        </div>
+        <div class="vision-section" id="vision"></div>
+      </div>
+    </section>
+
+    <!-- ================= PC SETUP ================= -->
+    <section class="section" id="setup" style="background: var(--bg-2);">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Hardware Arsenal</span>
+          <h2 class="section__title">Command Center</h2>
+        </div>
+        <div class="setup-grid" id="setup"></div>
+
+        <!-- Lightbox for the PC setup image -->
+        <div class="lightbox" id="setup-lightbox" role="dialog" aria-modal="true" aria-label="PC Setup full image">
+          <div class="lightbox__backdrop" id="setup-lightbox-backdrop"></div>
+          <img src="./assets/Images/PC.jpeg" alt="My PC Setup, full size" />
+          <button class="lightbox__close" id="setup-lightbox-close" aria-label="Close">✕</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="section__inner">
+        <div class="section__head reveal">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section__title">Contact Me</h2>
+        </div>
+        <div class="contact-grid" id="contact-cards"></div>
+
+        <div class="cta-banner reveal">
+          <h2>Let's build something great together 🚀</h2>
+          <p>Open to game development, application development, and teaching opportunities, remote or on-site.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="mailto:sivabalaa8@gmail.com">✉ Email Me</a>
+            <a class="btn btn--ghost" href="https://wa.me/919444546017" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="btn btn--ghost" href="SivaResumeNew.pdf" download="Siva_Balaa_Resume.pdf">⬇ Resume</a>
+          </div>
+          <div class="hero__socials" id="contact-socials" style="justify-content:center;margin-top:22px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand" id="footer-name"></span>
+      <p>© <span id="year"></span> Siva Balaa. Built with clean logic, not just tools.</p>
+      <div class="footer__links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT MODAL ================= -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__panel" id="modal-panel">
+      <button class="modal__close" id="modal-close" aria-label="Close">✕</button>
+      <div class="modal__layout">
+        <div class="modal__media-wrap">
+          <div class="modal__media" id="modal-media"></div>
+          <div class="modal__phases" id="modal-phases" style="display: none;"></div>
+        </div>
+        <div class="modal__body">
+          <h3 class="modal__title" id="modal-title"></h3>
+          <div class="modal__meta" id="modal-meta"></div>
+          <div class="modal__desc" id="modal-desc"></div>
+          <div class="modal__links" id="modal-links"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

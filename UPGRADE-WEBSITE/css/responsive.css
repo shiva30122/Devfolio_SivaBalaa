@@ -1,0 +1,59 @@
+/* ============================================================
+   UPGRADE-WEBSITE — responsive.css
+   ============================================================ */
+
+/* ---------- Tablet (≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+  .hero__inner { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 40px; }
+  .hero__pitch { margin-left: auto; margin-right: auto; }
+  .hero__cta, .hero__socials { justify-content: center; }
+  .hero__photo .chip--exp { left: 0; }
+  .hero__photo .chip--edu { right: 0; }
+  .about__grid { grid-template-columns: 1fr; gap: 30px; }
+  .about__photo { position: static; width: min(280px, 70vw); margin: 0 auto; }
+  .vision-card { padding: 34px 22px; }
+  .setup-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Mobile (≤ 768px) ---------- */
+@media (max-width: 768px) {
+  :root { --nav-h: 60px; }
+  .section { padding: 72px 18px; }
+
+  .nav__links, .nav__cta { display: none; }
+  .nav__burger { display: inline-flex; }
+
+  .hero { padding-top: calc(var(--nav-h) + 28px); }
+  .hero__photo .photo-ring { width: 200px; height: 200px; }
+  .hero__photo .chip { font-size: 0.72rem; padding: 6px 10px; }
+  .hero__photo .chip--exp { bottom: 14px; left: -6px; }
+  .hero__photo .chip--edu { top: 14px; right: -6px; }
+
+  .stats { grid-template-columns: 1fr; gap: 12px; }
+  .timeline::before { left: 12px; }
+  .tl-item { padding-left: 46px; }
+  .tl-dot { width: 26px; height: 26px; top: 24px; }
+  .tl-card__head { flex-direction: column; }
+
+  .projects-grid { grid-template-columns: 1fr; }
+  .teaching-grid { grid-template-columns: 1fr; }
+  .teaching-outcome { grid-template-columns: 1fr 1fr; }
+  .ws-grid { grid-template-columns: 1fr; }
+  .footer__inner { flex-direction: column; text-align: center; }
+  .modal__body { padding: 20px 18px 24px; }
+  .modal { padding: 12px; }
+  /* Modal on mobile: whole panel scrolls, media keeps its natural band */
+  .modal__layout { max-height: none; }
+  .modal__media { height: auto; aspect-ratio: 16 / 9; }
+  .modal__body { overflow-y: visible; flex: none; }
+  .modal__panel { overflow-y: auto; }
+}
+
+/* ---------- Small phones (≤ 480px) ---------- */
+@media (max-width: 480px) {
+  .hero__cta .btn { width: 100%; }
+  .teaching-outcome { grid-template-columns: 1fr; }
+  .cta-banner { padding: 36px 22px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .project-card__actions .btn { flex: 1 1 100%; }
+}
