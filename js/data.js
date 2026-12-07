@@ -722,6 +722,8 @@ const SETUP = {
     { label: "GPU", value: "NVIDIA RTX 4060Ti 16GB" },
     { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
     { label: "Storage", value: "2 TB NVMe + 1 TB HDD" },
+    { label: "Monitor", value: "Dual monitor setup (2 displays)" },
+    { label: "Mic", value: "MAONO microphone" },
     { label: "OS", value: "Linux (100% daily driver)" },
     { label: "Windows", value: "Available if preferred by the company" }
   ],
