@@ -12,7 +12,7 @@ const PROFILE = {
   pitch: "I build games, applications and software with clean architecture, and I teach others to do the same. From Unity game systems to React/Electron desktop apps and AI-driven workflows, I design the logic first, then ship it fast.",
   photo: "./assets/Profile.png",
   resume: "./SivaResumeNew.pdf",
-  location: "India, Chennai, Bengaluru & Remote",
+  location: "Tamil Nadu, Chennai · Bengaluru - Yemalur · Remote",
   education: "BCA, Bachelor of Computer Applications"
 };
 
@@ -29,7 +29,7 @@ const CONTACTS = [
   { label: "Email", value: "sivabalaa8@gmail.com", href: "mailto:sivabalaa8@gmail.com", icon: "✉️", note: "Great for detailed messages" },
   { label: "Phone", value: "+91 80155 23335", href: "tel:+918015523335", icon: "📞", note: "May miss regular calls due to network connectivity, WhatsApp is faster" },
   { label: "WhatsApp", value: "+91 94445 46017", href: "https://wa.me/919444546017", icon: "💬", preferred: true, note: "Message or call, preferred for fast replies" },
-  { label: "Location", value: "India, Chennai, Bengaluru & Remote", href: null, icon: "📍", note: "Family in Bengaluru as well, so I can work there too" }
+  { label: "Location", value: "Tamil Nadu, Chennai · Bengaluru - Yemalur · Remote", lines: ["Tamil Nadu, Chennai", "Bengaluru - Yemalur", "& Remote"], href: null, icon: "📍", note: "Family in Bengaluru as well, so I can work there too" }
 ];
 
 /* ---------- Live experience counters ----------

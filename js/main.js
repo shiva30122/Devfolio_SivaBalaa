@@ -352,13 +352,15 @@ function renderSetup() {
 function renderContact() {
   const wrap = $("#contact-cards");
   if (wrap) {
-    wrap.innerHTML = CONTACTS.map(c =>
-      '<a class="card contact-card reveal" href="' + (c.href || "#contact") + '"' + (c.href && c.href.startsWith("http") ? ' target="_blank" rel="noopener"' : "") + ">" +
+    wrap.innerHTML = CONTACTS.map(c => {
+      const valHtml = c.lines && c.lines.length ? c.lines.map(esc).join("<br>") : esc(c.value);
+      return '<a class="card contact-card reveal" href="' + (c.href || "#contact") + '"' + (c.href && c.href.startsWith("http") ? ' target="_blank" rel="noopener"' : "") + ">" +
         '<span class="ico">' + c.icon + "</span>" +
-        '<span><span class="lbl">' + esc(c.label) + (c.preferred ? ' <span class="contact-badge">Preferred</span>' : "") + '</span><br><span class="val">' + esc(c.value) + "</span>" +
+        '<span><span class="lbl">' + esc(c.label) + (c.preferred ? ' <span class="contact-badge">Preferred</span>' : "") + '</span><br><span class="val">' + valHtml + "</span>" +
         (c.note ? '<span class="contact-note">' + esc(c.note) + "</span>" : "") +
       "</span>" +
-      "</a>").join("");
+      "</a>";
+    }).join("");
   }
   const socials = $("#hero-socials");
   if (socials) {
