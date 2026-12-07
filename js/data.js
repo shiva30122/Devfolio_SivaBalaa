@@ -45,7 +45,7 @@ const EXPERIENCE = [
     id: "cdc",
     role: "Game Developer",
     company: "CDC IT SOLUTIONS PVT LTD",
-    companyMeta: "CHENNAI, INDIA",
+    companyMeta: "ONSITE, CHENNAI, INDIA",
     dates: "SEP 2026 - PRESENT",
     logo: null,
     companyUrl: "https://www.linkedin.com/company/cendecen-tech",
@@ -56,18 +56,19 @@ const EXPERIENCE = [
       "Developed reusable Unity Editor plugins: a configurable UI animation system with no external code dependency, image-compression quality/size preview, an AI-frame 2D animation alignment tool, and a scene manager with search, favourites and auto-load.",
       "Built the StoryTool inspector workflow with public variables and node-based linear story progression, tuning and test passes before designer handover.",
       "Integrated two independently developed mini-games into the main game: scene load/unload, automatic start, shared win/lose flow, exit and home navigation, plus coin-retry and rewarded-ad retry with central economy validation.",
-      "Distributed tasks and integration planning across two mini-game developers and testing teammates through a 48-hour deadline, client change cycles and designer handovers."
+      "Distributed tasks and integration planning across two mini-game developers and testing teammates through a 48-hour deadline, client change cycles and designer handovers.",
+      "First onsite role: worked in person with the Chennai team and colleagues, after remote-only collaborations."
     ],
     achievements: [
       "All mini-games integrated successfully with the full gameplay flow verified end to end.",
       "First contributed title approaching a Google Play Store public release, roughly 90% complete.",
-      "Custom tooling built once and reused across projects instead of rebuilt per project."
+      "Custom tooling built once and reused across projects instead of rebuilt per project, an approach introduced by CODE_V."
     ],
     tags: ["Unity", "C#", "Editor Plugins", "StoryTool", "Mini-Game Integration", "Rewarded Ads", "IAP Coin Shop", "Unity Shaders", "Team Coordination"],
     setup: null,
     docs: [],
     links: [
-      { label: "Demo Post", url: "https://www.linkedin.com/posts/siva-balaa-a770b020b_unity-gamedevelopment-unitydeveloper-activity-7535461928844902400-Rt6D", type: "link" }
+      { label: "Project Preview", url: "https://www.linkedin.com/posts/siva-balaa-a770b020b_unity-gamedevelopment-unitydeveloper-activity-7535461928844902400-Rt6D", type: "link" }
     ]
   },
   {
@@ -139,7 +140,8 @@ const EXPERIENCE = [
     ],
     achievements: [
       "Trained 12 college students who can now create games, applications and software independently.",
-      "Built a complete teaching curriculum covering Unity fundamentals, game logic and project structure."
+      "Built a complete teaching curriculum covering Unity fundamentals, game logic and project structure.",
+      "Taught AI fundamentals as well: how to understand AI, how to build projects with AI, and how to read and own the codebase yourself without letting AI take over the logic."
     ],
     tags: ["Unity", "C#", "Curriculum Design", "Teaching & Mentoring", "Student Training", "Problem-Solving"],
     setup: null,
