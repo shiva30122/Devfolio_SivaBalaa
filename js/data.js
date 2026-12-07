@@ -729,6 +729,9 @@ const SETUP = {
     "On Windows the same builds take much longer and sometimes run into build issues. The main culprit is the antivirus constantly scanning files, which slows everything down and wastes time, especially when I need multiple builds for Android testing. For a 10-iteration test loop, an APK build takes at most about <span class=\"hl\">3 minutes</span> on Linux, while on Windows it takes <span class=\"hl\">8+ minutes</span> per build. ADB install and ADB debug logs work normally on both, but the timing difference is the real cost. I keep my Linux environment upgraded with AI-assisted tooling so the workflow stays comfortable, repeatable and predictable. This is how and why I handle builds the way I do.",
     "Unity, Godot, Unreal Engine and other frameworks run stably in this setup, and switching between them does not require a PC restart. On Windows, installing or updating an engine, SDK, driver or build tool often needs a restart before everything works again; here I just close the editor and continue working. If a company requires Windows, I can switch. Linux is a performance choice, not a limitation.",
     "Working with local LLMs, testing, exploring and running models, is far more flexible and comfortable on Linux than on Windows. For me, staying on Linux is a mission, not just a preference."
+  ],
+  offClock: [
+    "I own PC games but I barely play them. I would rather create games than play them, so most of that time goes into building a game, learning a new skill, or exploring technology that is not even related to games. Off work I also install and experiment with custom ROMs, sometimes brick my Android phone, then recover it through EDL/BROM mode: opening the back cover, shorting the two test points to enter BROM, and reflashing. It is risky and genuinely fun, and it is the same curiosity that drives my local LLM experiments."
   ]
 };
 

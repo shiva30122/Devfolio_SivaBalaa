@@ -339,7 +339,8 @@ function renderSetup() {
 
   const note = $("#setup-note");
   if (note && SETUP.description) {
-    note.innerHTML = "<h3>Why Linux</h3>" + SETUP.description.map(p => "<p>" + p + "</p>").join("");
+    note.innerHTML = "<h3>Why Linux</h3>" + SETUP.description.map(p => "<p>" + p + "</p>").join("") +
+      (SETUP.offClock ? "<h3>Beyond Work</h3>" + SETUP.offClock.map(p => "<p>" + p + "</p>").join("") : "");
   }
 }
 
