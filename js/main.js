@@ -123,6 +123,48 @@ function renderCounters() {
 }
 
 /* ---------- Experience timeline ---------- */
+const NOTICE_MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+function pad2(n) { return String(n).padStart(2, "0"); }
+function fmtNoticeDate(d) { return pad2(d.getDate()) + " " + NOTICE_MONTHS[d.getMonth()] + " " + d.getFullYear(); }
+function fmtNoticeTime(d) { return pad2(d.getHours()) + ":" + pad2(d.getMinutes()) + ":" + pad2(d.getSeconds()); }
+
+function noticeMarkup(job) {
+  if (!job.noticeDays || !job.noticeStart) return "";
+  return '<div class="notice" data-start="' + job.noticeStart.getTime() + '" data-days="' + job.noticeDays + '">' +
+    '<span class="notice__label">Notice Period: ' + job.noticeDays + ' Days</span>' +
+    '<span class="notice__main"></span>' +
+    '<span class="notice__today"></span>' +
+  "</div>";
+}
+
+function initNoticeTimers() {
+  const nodes = $$(".notice");
+  if (!nodes.length) return;
+  function tick() {
+    const now = Date.now();
+    nodes.forEach(el => {
+      const start = parseInt(el.dataset.start, 10);
+      const days = parseInt(el.dataset.days, 10);
+      const end = start + days * 86400000;
+      const rem = Math.max(0, end - now);
+      const d = Math.floor(rem / 86400000);
+      const h = Math.floor((rem % 86400000) / 3600000);
+      const m = Math.floor((rem % 3600000) / 60000);
+      const s = Math.floor((rem % 60000) / 1000);
+      const main = el.querySelector(".notice__main");
+      const today = el.querySelector(".notice__today");
+      if (main) {
+        main.textContent = rem > 0
+          ? "Ends " + fmtNoticeDate(new Date(end)) + " · Remaining " + d + "d " + pad2(h) + ":" + pad2(m) + ":" + pad2(s)
+          : "Completed on " + fmtNoticeDate(new Date(end));
+      }
+      if (today) today.textContent = "Today: " + fmtNoticeDate(new Date(now)) + " · " + fmtNoticeTime(new Date(now)) + " (24h)";
+    });
+  }
+  tick();
+  setInterval(tick, 1000);
+}
+
 function renderExperience() {
   const wrap = $("#experience-list");
   if (!wrap) return;
@@ -150,7 +192,7 @@ function renderExperience() {
           '<div><h3 class="tl-card__role">' + esc(job.role) + '</h3>' +
           '<div class="tl-card__company">' + logo + company + '<span style="color:var(--faint);font-size:.82rem;font-family:var(--font-mono);">' + esc(job.companyMeta) + "</span></div></div>" +
           '<span class="tl-badge tl-badge--' + (job.badgeClass || "muted") + '">' + esc(job.dates) + "</span>" + (job.ongoing ? '<span class="tl-badge tl-badge--green" style="margin-left:8px;">ONGOING</span>' : "") +
-        "</div>" +
+        "</div>" + noticeMarkup(job) +
         '<ul class="tl-list">' + bullets + "</ul>" + ach +
         (tags ? '<div class="tl-tags">' + tags + "</div>" : "") + setup +
         (docs || links ? '<div class="tl-actions">' + docs + links + "</div>" : "") +
@@ -688,6 +730,7 @@ function initModal() {
 document.addEventListener("DOMContentLoaded", () => {
   renderCounters();
   renderExperience();
+  initNoticeTimers();
   renderProjects();
   initFilters();
   renderServices();

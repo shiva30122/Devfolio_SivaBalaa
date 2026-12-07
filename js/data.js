@@ -47,6 +47,8 @@ const EXPERIENCE = [
     company: "CDC IT SOLUTIONS PVT LTD",
     companyMeta: "ONSITE, CHENNAI, INDIA",
     dates: "SEP 2026 - PRESENT",
+    noticeStart: new Date(2026, 11, 8),
+    noticeDays: 30,
     logo: "./assets/Images/cdc-logo.png",
     companyUrl: "https://www.linkedin.com/company/cendecen-tech",
     badgeClass: "green",

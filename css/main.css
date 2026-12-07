@@ -304,6 +304,20 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .tl-tags { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
 .tl-actions { margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
 
+/* ---------- Notice period timer ---------- */
+.notice {
+  display: flex; flex-direction: column; gap: 3px;
+  margin-top: 14px; padding: 11px 15px;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  background: rgba(251, 191, 36, 0.06);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+.notice__label { color: var(--amber); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.7rem; }
+.notice__main { color: var(--text); }
+.notice__today { color: var(--muted); font-size: 0.75rem; }
+
 /* ---------- Tags / chips ---------- */
 .tag {
   font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted);
