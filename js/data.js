@@ -129,7 +129,7 @@ const EXPERIENCE = [
     badgeClass: "green",
     /* TODO: exact dates of the 12-student batch from Siva, currently placeholder */
     dates: "2025",
-    logo: null,
+    logo: "./assets/Images/sharmi-inc-logo.png",
     companyUrl: null,
     bullets: [
       "Founded SharMi Inc Games, an independent studio focused on games, applications and software development.",
