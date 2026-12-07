@@ -12,7 +12,7 @@ const PROFILE = {
   pitch: "I build games, applications and software with clean architecture, and I teach others to do the same. From Unity game systems to React/Electron desktop apps and AI-driven workflows, I design the logic first, then ship it fast.",
   photo: "./assets/Profile.png",
   resume: "./SivaResumeNew.pdf",
-  location: "India, Chennai & Remote",
+  location: "India, Chennai, Bengaluru & Remote",
   education: "BCA, Bachelor of Computer Applications"
 };
 
@@ -29,7 +29,7 @@ const CONTACTS = [
   { label: "Email", value: "sivabalaa8@gmail.com", href: "mailto:sivabalaa8@gmail.com", icon: "✉️", note: "Great for detailed messages" },
   { label: "Phone", value: "+91 80155 23335", href: "tel:+918015523335", icon: "📞", note: "May miss regular calls due to network connectivity, WhatsApp is faster" },
   { label: "WhatsApp", value: "+91 94445 46017", href: "https://wa.me/919444546017", icon: "💬", preferred: true, note: "Message or call, preferred for fast replies" },
-  { label: "Location", value: "India, Chennai & Remote", href: null, icon: "📍" }
+  { label: "Location", value: "India, Chennai, Bengaluru & Remote", href: null, icon: "📍", note: "Family in Bengaluru as well, so I can work there too" }
 ];
 
 /* ---------- Live experience counters ----------
@@ -727,7 +727,7 @@ const SETUP = {
     { label: "Storage", value: "2TB Crucial P3 Plus NVMe Gen 4 (2 × 1TB) + 1TB HDD" },
     { label: "Monitor", value: "2 × Samsung monitors (32-inch + 27-inch)" },
     { label: "Mic", value: "MAONO microphone" },
-    { label: "Laptop", value: "Dell Latitude E5530 (Linux)" },
+    { label: "Laptop", value: "Dell Latitude E5530 (Zorin OS 17)" },
     { label: "OS", value: "Zorin OS 18.1 (Ubuntu/Debian-based), 100% daily driver" },
     { label: "Windows", value: "Available if preferred by the company" }
   ],
