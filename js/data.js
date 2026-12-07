@@ -78,7 +78,7 @@ const EXPERIENCE = [
     companyMeta: "REMOTE, INDIA",
     /* TODO: exact start date from Siva, currently placeholder */
     dates: "2025 - Present",
-    logo: null,
+    logo: "./assets/Images/revival-mastery-logo.png",
     companyUrl: null,
     badgeClass: "green",
     ongoing: true,
