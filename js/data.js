@@ -719,12 +719,12 @@ const SETUP = {
   image: "./assets/Images/PC.jpeg",
   specs: [
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
-    { label: "GPU", value: "NVIDIA RTX 4060Ti 16GB" },
-    { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
+    { label: "GPU", value: "NVIDIA RTX 4060 Ti 16GB (128-bit, 288 GB/s)" },
+    { label: "RAM", value: "2 × 16GB DDR5 @ 6000MHz" },
     { label: "Storage", value: "2 × Crucial P3 Plus 1 TB NVMe (Gen 4) + 1 TB HDD" },
     { label: "Monitor", value: "2 × Samsung monitors (32-inch + 27-inch)" },
     { label: "Mic", value: "MAONO microphone" },
-    { label: "OS", value: "Linux (100% daily driver)" },
+    { label: "OS", value: "Zorin OS 18.1 (Ubuntu/Debian-based), 100% daily driver" },
     { label: "Windows", value: "Available if preferred by the company" }
   ],
   description: [
