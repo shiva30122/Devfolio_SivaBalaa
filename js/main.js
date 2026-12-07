@@ -304,7 +304,7 @@ function renderWorkStyle() {
 
 /* ---------- Future Vision ---------- */
 function renderVision() {
-  const wrap = $("#vision");
+  const wrap = $("#vision-content");
   if (!wrap) return;
   wrap.innerHTML =
     '<div class="card vision-card reveal">' +
@@ -323,7 +323,7 @@ function renderVision() {
 
 /* ---------- Setup ---------- */
 function renderSetup() {
-  const wrap = $("#setup");
+  const wrap = $("#setup-grid");
   if (!wrap) return;
   wrap.innerHTML =
     '<div class="setup-img-wrap reveal" onclick="openSetupLightbox()" title="Click to enlarge">' +

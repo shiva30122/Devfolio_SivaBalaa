@@ -721,7 +721,8 @@ const SETUP = {
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
     { label: "GPU", value: "NVIDIA RTX 4060Ti 16GB" },
     { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
-    { label: "Storage", value: "2 TB NVMe + 1 TB HDD" }
+    { label: "Storage", value: "2 TB NVMe + 1 TB HDD" },
+    { label: "OS", value: "Linux (100% daily driver)" }
   ]
 };
 
