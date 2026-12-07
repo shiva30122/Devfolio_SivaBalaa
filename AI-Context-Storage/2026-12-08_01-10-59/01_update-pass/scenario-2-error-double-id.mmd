@@ -1,0 +1,17 @@
+flowchart TD
+    A(["document.querySelector('#vision')"]) --> B{"two elements with id=vision?"}
+    B -->|"Yes"| C["returns FIRST in document order"]
+    C --> D["section#vision (line 237)"]
+    D --> E["renderVision sets section.innerHTML = card"]
+    E --> F["section__head + section__inner destroyed"]
+    F --> G(["Future Vision heading GONE"])
+    B -->|"No"| H["returns intended hook div"]
+    H --> I(["card injected inside section, head kept"])
+
+    J(["document.querySelector('#setup')"]) --> K{"two elements with id=setup?"}
+    K -->|"Yes"| L["returns section#setup (line 248)"]
+    L --> M["renderSetup wipes section content"]
+    M --> N["#setup-lightbox removed from DOM"]
+    N --> O["initLightbox(): $('#setup-lightbox') = null -> early return"]
+    O --> P(["Click to enlarge does nothing"])
+    K -->|"No"| Q(["hook div only, lightbox survives"])

@@ -1,0 +1,20 @@
+flowchart TD
+    START(["window load -> startGame()"]) --> CD["countdown 3..2..1 interval"]
+    CD --> LOOP{"startGameLoop()"}
+    LOOP --> I1["gameInterval = setInterval(tick, 33ms)"]
+
+    RETRY(["Re_Try clicked during countdown"]) --> START
+    START --> GUARD{"gameInterval != null?"}
+    GUARD -->|"No guard (current)"| DUP["second interval stacks"]
+    GUARD -->|"R1 guard: clearInterval first"| CLEAN["old interval cleared"]
+
+    DUP --> FAST["obstacles move 2x speed"]
+    FAST --> OVER["gameOver() x2"]
+    OVER --> REDIR["two redirect intervals"]
+
+    CLEAN --> I1
+    I1 --> TICK["updateObstacles -> obstacle.el.style.top"]
+    TICK --> COLL{"collision?"}
+    COLL -->|"Yes"| GO["gameOver(): clear gameInterval = null"]
+    GO --> RC["redirect countdown -> index.html#projects"]
+    RC --> DONE(["one redirect"])

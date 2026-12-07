@@ -1,0 +1,16 @@
+flowchart TD
+    START(["Open index.html"]) --> BOOT["DOMContentLoaded"]
+    BOOT --> R1["renderVision() -> #vision-content"]
+    BOOT --> R2["renderSetup() -> #setup-grid"]
+    BOOT --> R3["renderContact / renderHero / renderAbout"]
+    R1 --> CHECK1{"section#vision head still in DOM?"}
+    R2 --> CHECK2{"#setup-lightbox still in DOM?"}
+    CHECK1 -->|"Yes"| OK1["Future Vision heading visible"]
+    CHECK1 -->|"No"| BAD1["heading wiped = B1"]
+    CHECK2 -->|"Yes"| OK2["initLightbox binds backdrop/X/Escape"]
+    CHECK2 -->|"No"| BAD2["lightbox dead = B2"]
+    OK1 --> FOOTER["footer Play link -> game.html"]
+    OK2 --> FOOTER
+    FOOTER --> DONE(["Page complete, 0 console errors"])
+    BAD1 --> DONE
+    BAD2 --> DONE

@@ -1,0 +1,21 @@
+flowchart TD
+    START(["js/data.js EXPERIENCE.push cdc object"]) --> BOOT["DOMContentLoaded"]
+    BOOT --> R["renderExperience()"]
+    R --> MAP["EXPERIENCE.map((job,i) => card)"]
+    MAP --> OPT{"optional fields present?"}
+    OPT -->|"logo null"| NOLOGO["skip img.logo-mini"]
+    OPT -->|"companyUrl null"| NOLINK["plain text company"]
+    OPT -->|"docs [] and links []"| NOACT["skip .tl-actions"]
+    OPT -->|"all present"| FULL["render logo + link + buttons"]
+    NOLOGO --> BADGE{"badgeClass"}
+    NOLINK --> BADGE
+    NOACT --> BADGE
+    FULL --> BADGE
+    BADGE -->|"plain"| P["tl-badge--plain"]
+    BADGE -->|"green + ongoing"| G["tl-badge--green + ONGOING"]
+    BADGE -->|"muted"| M["tl-badge--muted"]
+    P --> OUT["insert into #experience-list"]
+    G --> OUT
+    M --> OUT
+    OUT --> REV["observeReveals() fade-up"]
+    REV --> DONE(["CDC card first in timeline"])
