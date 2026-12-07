@@ -57,7 +57,7 @@ const EXPERIENCE = [
       "Built the StoryTool inspector workflow with public variables and node-based linear story progression, tuning and test passes before designer handover.",
       "Integrated two independently developed mini-games into the main game: scene load/unload, automatic start, shared win/lose flow, exit and home navigation, plus coin-retry and rewarded-ad retry with central economy validation.",
       "Distributed tasks and integration planning across two mini-game developers and testing teammates through a 48-hour deadline, client change cycles and designer handovers.",
-      "First onsite role: worked in person with the Chennai team and colleagues, after remote-only collaborations."
+      "<strong>First onsite experience of my career:</strong> worked in person with the Chennai team and colleagues, after remote-only collaborations."
     ],
     achievements: [
       "All mini-games integrated successfully with the full gameplay flow verified end to end.",
@@ -592,8 +592,8 @@ const SKILL_GROUPS = [
       { name: "Unity Version Control", level: "Experienced", pct: 85 },
       { name: "Git", level: "Experienced", pct: 88 },
       { name: "Android Deployment", level: "Intermediate", pct: 70 },
-      { name: "HTML, CSS & JS", level: "Intermediate", pct: 60 },
-      { name: "SQLite Database", level: "Basic", pct: 55 }
+      { name: "HTML, CSS & JS", level: "Experienced", pct: 85 },
+      { name: "SQLite Database", level: "Experienced", pct: 85 }
     ]
   },
   {
