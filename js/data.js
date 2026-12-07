@@ -722,7 +722,8 @@ const SETUP = {
     { label: "GPU", value: "NVIDIA RTX 4060Ti 16GB" },
     { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
     { label: "Storage", value: "2 TB NVMe + 1 TB HDD" },
-    { label: "OS", value: "Linux (100% daily driver)" }
+    { label: "OS", value: "Linux (100% daily driver)" },
+    { label: "Windows", value: "Available if preferred by the company" }
   ],
   description: [
     "I use <strong>Linux</strong> as my primary OS because it keeps <span class=\"hl\">GPU utilization lower</span> and gives me the fastest possible build times. A rebuild with no code changes takes about <span class=\"hl\">30 seconds</span>, and a rebuild with a large batch of changes, a <span class=\"hl\">2 GB APK</span>, takes about <span class=\"hl\">2 minutes 40 seconds</span>.",
