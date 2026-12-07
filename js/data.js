@@ -75,20 +75,22 @@ const EXPERIENCE = [
   },
   {
     id: "revival",
-    role: "Online Educator",
+    role: "Online Programming & Game Development Instructor",
     company: "Revival Mastery",
-    companyMeta: "REMOTE, INDIA",
-    /* TODO: exact start date from Siva, currently placeholder */
-    dates: "2025 - Present",
+    companyMeta: "REMOTE - INDIA",
+    dates: "JULY 2026 - PRESENT",
     logo: "./assets/Images/revival-mastery-logo.png",
     companyUrl: null,
     badgeClass: "green",
     ongoing: true,
     bullets: [
-      "Teach students online in one-to-one and small-group classes.",
-      "Deliver engaging subject / skill coaching, prepare class material and supervise homework.",
-      "Follow a structured curriculum and policies with fully professional conduct.",
-      "Maintain a suitable learning environment and keep teaching inclusive, culturally sensitive and privacy-respecting."
+      "Teach programming and game development concepts through structured online coaching, adapting lessons to each student's skill level and learning goals.",
+      "Prepare and deliver practical lessons, assignments, and homework focused on programming fundamentals, game development, and problem-solving.",
+      "Guide students through hands-on projects, explaining programming logic, implementation approaches, debugging, and development workflows.",
+      "Provide individual feedback and supervise student assignments to improve technical understanding and practical development skills.",
+      "Create a professional, supportive online learning environment while maintaining clear communication and consistent lesson schedules.",
+      "Adapt teaching methods, curriculum, and lesson content according to student requirements, subject complexity, and learning progress.",
+      "Conduct remote classes using online communication and collaboration tools while maintaining reliable internet connectivity and a suitable teaching environment."
     ],
     achievements: [
       "Built a consistent base of online students through professional, structured coaching.",
