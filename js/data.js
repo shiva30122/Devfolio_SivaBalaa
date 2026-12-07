@@ -43,7 +43,7 @@ const COUNTERS = [
 const EXPERIENCE = [
   {
     id: "cdc",
-    role: "Game Developer",
+    role: "Senior Game Developer",
     company: "CDC IT SOLUTIONS PVT LTD",
     companyMeta: "ONSITE, CHENNAI, INDIA",
     dates: "SEP 2026 - PRESENT",
@@ -58,6 +58,9 @@ const EXPERIENCE = [
       "Developed reusable Unity Editor plugins: a configurable UI animation system with no external code dependency, image-compression quality/size preview, an AI-frame 2D animation alignment tool, and a scene manager with search, favourites and auto-load.",
       "Built the StoryTool inspector workflow with public variables and node-based linear story progression, tuning and test passes before designer handover.",
       "Integrated two independently developed mini-games into the main game: scene load/unload, automatic start, shared win/lose flow, exit and home navigation, plus coin-retry and rewarded-ad retry with central economy validation.",
+      "Implemented IAP coin-shop integration and the purchase flow inside the central economy manager, covering retry costs, coin validation and rewarded-ad fallback.",
+      "Managed Unity scene loading and scene freezing across multiple scenes, and applied scene optimization techniques to keep the mobile build performant.",
+      "Owned end-to-end technical decisions from first implementation to final integration, working directly from the designer's GDD with the designer alone and no additional direction.",
       "Distributed tasks and integration planning across two mini-game developers and testing teammates through a 48-hour deadline, client change cycles and designer handovers.",
       "<strong>First onsite experience of my career:</strong> worked in person with the Chennai team and colleagues, after remote-only collaborations."
     ],
@@ -66,7 +69,7 @@ const EXPERIENCE = [
       "First contributed title approaching a Google Play Store public release, roughly 90% complete.",
       "Custom tooling built once and reused across projects instead of rebuilt per project, an approach introduced by CODE_V."
     ],
-    tags: ["Unity", "C#", "Editor Plugins", "StoryTool", "Mini-Game Integration", "Rewarded Ads", "IAP Coin Shop", "Unity Shaders", "Team Coordination"],
+    tags: ["Unity", "C#", "Editor Plugins", "StoryTool", "Mini-Game Integration", "Rewarded Ads", "IAP Coin Shop", "Scene Management", "Scene Optimization", "Mobile Optimization", "Unity Shaders", "Team Coordination"],
     setup: null,
     docs: [],
     links: [
