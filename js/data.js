@@ -717,8 +717,8 @@ const FUTURE_VISION = {
 /* ---------- PC Setup ---------- */
 const SETUP = {
   gallery: [
-    { src: "./assets/Images/setup-current.jpg", label: "CURRENT SETUP", current: true },
-    { src: "./assets/Images/PC.jpeg", label: "PREVIOUS SETUP", current: false }
+    { src: "./assets/Images/PC.jpeg", label: "PREVIOUS SETUP", current: false },
+    { src: "./assets/Images/setup-current.jpg", label: "CURRENT SETUP", current: true }
   ],
   specs: [
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
@@ -727,6 +727,7 @@ const SETUP = {
     { label: "Storage", value: "2TB Crucial P3 Plus NVMe Gen 4 (2 × 1TB) + 1TB HDD" },
     { label: "Monitor", value: "2 × Samsung monitors (32-inch + 27-inch)" },
     { label: "Mic", value: "MAONO microphone" },
+    { label: "Laptop", value: "Dell Latitude E5530 (Linux)" },
     { label: "OS", value: "Zorin OS 18.1 (Ubuntu/Debian-based), 100% daily driver" },
     { label: "Windows", value: "Available if preferred by the company" }
   ],
