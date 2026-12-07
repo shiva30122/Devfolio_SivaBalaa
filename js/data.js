@@ -721,7 +721,7 @@ const SETUP = {
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
     { label: "GPU", value: "NVIDIA RTX 4060Ti 16GB" },
     { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
-    { label: "Storage", value: "2 TB NVMe + 1 TB HDD" },
+    { label: "Storage", value: "2 × Crucial P3 Plus 1 TB NVMe (Gen 4) + 1 TB HDD" },
     { label: "Monitor", value: "2 × Samsung monitors (32-inch + 27-inch)" },
     { label: "Mic", value: "MAONO microphone" },
     { label: "OS", value: "Linux (100% daily driver)" },
