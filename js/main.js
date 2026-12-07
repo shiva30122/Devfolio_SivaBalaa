@@ -336,6 +336,11 @@ function renderSetup() {
         '<span class="spec__value">' + esc(s.value) + "</span>" +
       "</div>").join("") +
     "</div>";
+
+  const note = $("#setup-note");
+  if (note && SETUP.description) {
+    note.innerHTML = "<h3>Why Linux</h3>" + SETUP.description.map(p => "<p>" + p + "</p>").join("");
+  }
 }
 
 /* ---------- Contact ---------- */

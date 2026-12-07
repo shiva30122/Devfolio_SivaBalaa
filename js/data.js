@@ -723,6 +723,11 @@ const SETUP = {
     { label: "RAM", value: "32GB DDR5 @ 6000MHz" },
     { label: "Storage", value: "2 TB NVMe + 1 TB HDD" },
     { label: "OS", value: "Linux (100% daily driver)" }
+  ],
+  description: [
+    "I use <strong>Linux</strong> as my primary OS because it keeps <span class=\"hl\">GPU utilization lower</span> and gives me the fastest possible build times. A rebuild with no code changes takes about <span class=\"hl\">30 seconds</span>, and a rebuild with a large batch of changes, a <span class=\"hl\">2 GB APK</span>, takes about <span class=\"hl\">2 minutes 40 seconds</span>.",
+    "On Windows the same builds take much longer and sometimes run into build issues. I keep my Linux environment upgraded with AI-assisted tooling so the workflow stays comfortable, repeatable and predictable. This is how and why I handle builds the way I do.",
+    "Unity, Godot, Unreal Engine and other frameworks run stably in this setup, and switching between them does not require a PC restart. If a company requires Windows, I can switch. Linux is a performance choice, not a limitation."
   ]
 };
 
