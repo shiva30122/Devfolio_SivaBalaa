@@ -717,8 +717,8 @@ const FUTURE_VISION = {
 /* ---------- PC Setup ---------- */
 const SETUP = {
   gallery: [
-    { src: "./assets/Images/PC.jpeg", label: "PREVIOUS SETUP", current: false },
-    { src: "./assets/Images/setup-current.jpg", label: "CURRENT SETUP", current: true }
+    { src: "./assets/Images/setup-current.jpg", label: "CURRENT SETUP", current: true },
+    { src: "./assets/Images/PC.jpeg", label: "PREVIOUS SETUP", current: false }
   ],
   specs: [
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
