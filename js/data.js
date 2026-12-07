@@ -716,7 +716,10 @@ const FUTURE_VISION = {
 
 /* ---------- PC Setup ---------- */
 const SETUP = {
-  image: "./assets/Images/PC.jpeg",
+  gallery: [
+    { src: "./assets/Images/setup-current.jpg", label: "CURRENT SETUP", current: true },
+    { src: "./assets/Images/PC.jpeg", label: "PREVIOUS SETUP", current: false }
+  ],
   specs: [
     { label: "CPU", value: "Intel i7-14700K (20 Cores / 28 Threads)" },
     { label: "GPU", value: "NVIDIA RTX 4060 Ti 16GB (128-bit, 288 GB/s)" },

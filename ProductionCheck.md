@@ -158,6 +158,7 @@ Asset sizes served by production (match local commit `e30d8d9`):
 - Mic: MAONO microphone
 - OS: Zorin OS 18.1 (Ubuntu/Debian-based), 100% daily driver
 - Windows: Available if preferred by the company
+- **Setup gallery:** `CURRENT SETUP` (new photo) + `PREVIOUS SETUP`, each opens a captioned lightbox
 - **Why Linux** block: lower GPU use · 30 s no-change rebuild · 2:40 for a 2 GB APK ·
   antivirus slowdown on Windows · 10 iterations 3 min vs 8+ min · ADB same ·
   Unity/Godot/Unreal stable without PC restart · local LLM flexibility · mission

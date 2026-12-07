@@ -325,11 +325,15 @@ function renderVision() {
 function renderSetup() {
   const wrap = $("#setup-grid");
   if (!wrap) return;
-  wrap.innerHTML =
-    '<div class="setup-img-wrap reveal" onclick="openSetupLightbox()" title="Click to enlarge">' +
-      '<img src="' + esc(SETUP.image) + '" alt="My PC Setup" loading="lazy">' +
+  const shots = (SETUP.gallery || []).map((g, i) =>
+    '<div class="setup-img-wrap reveal" data-delay="' + i + '" onclick="openSetupLightbox(\'' + esc(g.src) + '\', \'' + esc(g.label) + '\')" title="Click to enlarge">' +
+      '<img src="' + esc(g.src) + '" alt="' + esc(g.label) + '" loading="lazy">' +
+      '<span class="setup-badge' + (g.current ? " setup-badge--current" : "") + '">' + esc(g.label) + "</span>" +
       '<span class="zoom-hint">🔍 Click to enlarge</span>' +
-    "</div>" +
+    "</div>").join("");
+
+  wrap.innerHTML =
+    '<div class="setup-shots">' + shots + "</div>" +
     '<div class="specs">' + SETUP.specs.map((s, i) =>
       '<div class="spec reveal" data-delay="' + (i % 3) + '">' +
         '<span class="spec__label">' + esc(s.label) + "</span>" +
@@ -696,8 +700,12 @@ function initHero3D() {
 }
 
 /* ---------- Setup lightbox ---------- */
-function openSetupLightbox() {
+function openSetupLightbox(src, label) {
   const lb = $("#setup-lightbox");
+  const img = $("#setup-lightbox-img");
+  const cap = $("#setup-lightbox-caption");
+  if (img && src) img.src = src;
+  if (cap) cap.textContent = label || "";
   if (lb) lb.classList.add("open");
 }
 function closeSetupLightbox() {

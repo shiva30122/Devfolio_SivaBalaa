@@ -429,6 +429,17 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .setup-img-wrap { position: relative; cursor: zoom-in; width: min(100%, 520px); margin: 0 auto; }
 .setup-img-wrap img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--border); transition: transform 0.3s ease; }
 .setup-img-wrap:hover img { transform: scale(1.02); }
+
+/* Setup gallery: current + previous */
+.setup-shots { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+.setup-badge {
+  position: absolute; top: 12px; left: 12px;
+  font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em;
+  padding: 4px 11px; border-radius: 999px;
+  background: rgba(10, 15, 30, 0.85); border: 1px solid var(--border); color: var(--muted);
+  backdrop-filter: blur(4px); pointer-events: none;
+}
+.setup-badge--current { color: var(--green); border-color: rgba(52, 211, 153, 0.4); background: rgba(52, 211, 153, 0.1); }
 .zoom-hint { position: absolute; bottom: 12px; right: 12px; font-size: 0.72rem; font-family: var(--font-mono); color: var(--text); background: rgba(10, 15, 30, 0.85); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; pointer-events: none; }
 .specs { display: flex; flex-direction: column; gap: 12px; align-items: center; margin-top: 42px; }
 .spec { display: flex; align-items: center; gap: 14px; width: fit-content; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 18px; transition: border-color 0.2s ease, transform 0.2s ease; }
@@ -546,6 +557,12 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 .lightbox img { position: relative; max-width: 92vw; max-height: 88vh; border-radius: var(--radius); border: 1px solid var(--border-strong); box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6); }
 .lightbox__close { position: absolute; top: 18px; right: 18px; width: 42px; height: 42px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); font-size: 1.1rem; z-index: 2; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease; }
 .lightbox__close:hover { color: var(--accent); border-color: var(--border-strong); }
+.lightbox__caption {
+  position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%);
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.12em; color: var(--text);
+  background: rgba(10, 15, 30, 0.88); border: 1px solid var(--border);
+  padding: 5px 14px; border-radius: 999px; white-space: nowrap;
+}
 
 /* ---------- Back to top ---------- */
 .to-top {
