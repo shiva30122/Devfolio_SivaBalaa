@@ -748,7 +748,7 @@ const ABOUT = {
     "I am a passionate <strong>Unity Developer</strong> who believes that great games are built on solid logic, not just tools.",
     "My career took a defining turn after a technical interview where I realized I had become too reliant on AI. That moment was my wake-up call: I went back, rebuilt my fundamentals, and re-learned the core logic behind everything I write. Today I work with AI as a force multiplier, but I own the architecture, the decisions, and the code.",
     "Beyond game development, I build <strong>applications and software</strong>, from Android apps to React/Electron desktop tools with AI engines. I also <strong>teach</strong>: I founded <strong>SharMi Inc Games</strong>, where I designed and ran a Unity internship that trained <strong>12 college students</strong> to build games, apps and software on their own, and I currently teach online classes. Right now I am also <strong>mastering Unreal Engine</strong> to expand my toolkit.",
-    "I don't build only for myself. I care about the team around me - I teach them, share what I learn, and make sure the whole team grows together. For me the goal is simple: turn developer friends into a developer family.",
+    "I don't build only for myself. I care about the team around me - I teach them, share what I learn, and learn from other developers just as much. For me the goal is simple: turn developer friends into a developer family.",
     "My focus: clean architecture, fast iteration, real problem-solving, and passing that mindset on to the next generation of developers."
   ]
 };
