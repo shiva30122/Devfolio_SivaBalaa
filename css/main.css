@@ -178,6 +178,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 
 .hero__name { font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; background: linear-gradient(180deg, #fff, #b9c6dd); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 
+.hero__nick { margin-top: 9px; font-family: var(--font-mono); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+
 .hero__role { margin-top: 14px; font-family: var(--font-head); font-size: clamp(1.15rem, 3vw, 1.6rem); color: var(--text); min-height: 2.2em; }
 .hero__role .caret { display: inline-block; width: 3px; height: 1em; background: var(--accent); vertical-align: text-bottom; margin-left: 3px; animation: blink 1s steps(1) infinite; }
 

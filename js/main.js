@@ -395,6 +395,8 @@ function renderHero() {
   if (pitch) pitch.textContent = PROFILE.pitch;
   const hello = $(".hero__hello");
   if (hello) hello.textContent = "Hello, I'm";
+  const nick = $("#hero-nick");
+  if (nick && PROFILE.nickname) nick.textContent = PROFILE.nickname;
 }
 
 /* ---------- About text ---------- */

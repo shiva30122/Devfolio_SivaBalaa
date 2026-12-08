@@ -7,6 +7,7 @@
 /* ---------- Profile ---------- */
 const PROFILE = {
   name: "Siva Balaa",
+  nickname: "SharMi-Dev",
   firstName: "Siva",
   roles: ["Game Developer", "Application Developer", "Online Educator", "SharMi Inc Games Founder & CEO"],
   pitch: "I build games, applications and software with clean architecture, and I teach others to do the same. From Unity game systems to React/Electron desktop apps and AI-driven workflows, I design the logic first, then ship it fast.",
