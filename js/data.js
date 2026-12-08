@@ -669,14 +669,14 @@ const SERVICES = [
   {
     icon: "🧩",
     title: "Asset-Based Production",
-    desc: "Already have 3D models, VFX or other assets? Send them to SharMi Inc Games and I will turn them into a finished, playable game.",
-    tags: ["3D Models", "VFX", "Asset Integration", "SharMi Inc Games"]
+    desc: "Already have 3D models, VFX or other assets? Send them to us and we will turn them into a finished, playable game. A GDD is required to start — if you do not have one, we will create it with you and confirm the scope before production. Simply contact us to discuss.",
+    tags: ["3D Models", "VFX", "Asset Integration", "GDD Required", "SharMi Inc Games"]
   },
   {
     icon: "🛠️",
     title: "Full Production From Scratch",
-    desc: "At SharMi Inc Games I can also build everything from scratch, including creating the assets themselves. Please note: creating assets from scratch adds extra asset-production charges.",
-    tags: ["Concept", "Code", "Assets", "From Scratch", "SharMi Inc Games"]
+    desc: "At SharMi Inc Games we can also build everything from scratch, including creating the assets themselves. A GDD is required, and creating assets from scratch adds extra asset-production charges.",
+    tags: ["Concept", "Code", "Assets", "From Scratch", "GDD Required", "SharMi Inc Games"]
   },
   {
     icon: "🧑‍🏫",
