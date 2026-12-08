@@ -669,7 +669,7 @@ const SERVICES = [
   {
     icon: "🧩",
     title: "Asset-Based Production",
-    desc: "Already have 3D models, VFX or other assets? Send them to us and we will turn them into a finished, playable game. A GDD is required to start — if you do not have one, we will create it with you and confirm the scope before production. Simply contact us to discuss.",
+    desc: "Already have 3D models, VFX or other assets? Send them to us and we will turn them into a finished, playable game. A GDD is required to start - if you do not have one, we will create it with you and confirm the scope before production. Simply contact us to discuss.",
     tags: ["3D Models", "VFX", "Asset Integration", "GDD Required", "SharMi Inc Games"]
   },
   {

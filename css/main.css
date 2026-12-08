@@ -1,5 +1,5 @@
 /* ============================================================
-   UPGRADE-WEBSITE — main.css
+   UPGRADE-WEBSITE - main.css
    Professional dark slate theme · single cyan accent
    ============================================================ */
 
@@ -158,7 +158,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.25; font-weight: 
 /* Background layers */
 .hero__bg { position: absolute; inset: 0; z-index: 0; }
 .hero__canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0.85; }
-/* square grid pattern removed — clean dark background */
+/* square grid pattern removed - clean dark background */
 .hero__glow {
   position: absolute; width: 640px; height: 640px; border-radius: 50%;
   background: radial-gradient(circle, rgba(34, 211, 238, 0.14), transparent 65%);

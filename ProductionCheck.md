@@ -1,4 +1,4 @@
-# Production Check — Vercel Deployment
+# Production Check - Vercel Deployment
 
 **Project:** `portfolio-sivabalaa`
 **Project ID:** `prj_6h3vxRiYFVf7ud4yx1sv27dXQITT`
@@ -6,7 +6,7 @@
 **Production domain:** https://devfolio-sivabalaa.vercel.app
 **Repository:** https://github.com/shiva30122/Devfolio_SivaBalaa
 **Branch:** `main`
-**Status:** ✅ **READY — build and deployment successful**
+**Status:** ✅ **READY - build and deployment successful**
 **Last checked:** 2026-12-08
 
 ---
@@ -17,9 +17,9 @@
 |---|---|---|
 | Last deploy before this session | `ddcd554` | ✅ Ready (old site) |
 | All feature commits (CDC, logos, Linux, resume…) | `37557cf` → `e30d8d9` | ❌ **Build Failed** in **4 seconds** |
-| Fix commit | `4f28478` | ✅ **Ready** — current production |
+| Fix commit | `4f28478` | ✅ **Ready** - current production |
 
-Every deploy after `ddcd554` failed **before building anything**. The code was never the problem —
+Every deploy after `ddcd554` failed **before building anything**. The code was never the problem -
 GitHub always had the correct files.
 
 ---
@@ -64,14 +64,14 @@ Added a root `package.json` pinning a supported Node version. Vercel gives `engi
 
 > "You can define the major Node.js version in the `engines#node` section of the `package.json`
 > to override the one you have selected in the Project Settings."
-> — https://vercel.com/docs/functions/runtimes/node-js/node-js-versions
+> - https://vercel.com/docs/functions/runtimes/node-js/node-js-versions
 
 ```json
 {
   "name": "devfolio-sivabalaa",
   "version": "1.0.0",
   "private": true,
-  "description": "Siva Balaa portfolio — static HTML/CSS/JS site",
+  "description": "Siva Balaa portfolio - static HTML/CSS/JS site",
   "engines": {
     "node": "26.x"
   }
@@ -104,7 +104,7 @@ curl -s https://devfolio-sivabalaa.vercel.app/js/data.js | grep -oE \
   "Senior Game Developer|CDC IT SOLUTIONS PVT LTD|Zorin OS 18.1|XPG 32GB|MAONO microphone|Online Programming & Game Development Instructor|Project Preview" | sort -u
 ```
 
-Result — every new marker is present:
+Result - every new marker is present:
 
 ```text
 CDC IT SOLUTIONS PVT LTD
@@ -127,27 +127,27 @@ Asset sizes served by production (match local commit `e30d8d9`):
 | `SivaResumeNew.pdf` | 200 | 267,484 (5 pages) |
 | `assets/Images/cdc-logo.png` | 200 | 16,906 |
 | `assets/Images/sharmi-inc-logo.png` | 200 | 118,446 |
-| Cache-bust version | — | `?v=20261208m` |
+| Cache-bust version | - | `?v=20261208m` |
 
 ---
 
 ## 5. What this deployment contains
 
 ### Experience timeline
-- **CDC IT SOLUTIONS PVT LTD** — Senior Game Developer, ONSITE, CHENNAI, INDIA,
+- **CDC IT SOLUTIONS PVT LTD** - Senior Game Developer, ONSITE, CHENNAI, INDIA,
   `SEP 2026 - PRESENT`, green `ONGOING` badge, CDC logo
   - 9 bullets: Junior Agent Family Mission, reusable Unity Editor plugins, StoryTool,
     mini-game integration, IAP coin shop, scene loading/freezing + optimization,
     end-to-end GDD ownership, task distribution / 48-hour deadline, first onsite role
   - 3 achievements (incl. CODE_V credit for reusable tooling)
   - 12 tech tags incl. Scene Management / Scene Optimization / Mobile Optimization
-  - **Notice Period timer** — 30 days from 08 DEC 2026, ends **07 JAN 2027**,
+  - **Notice Period timer** - 30 days from 08 DEC 2026, ends **07 JAN 2027**,
     live `d / hh:mm:ss` countdown + today's date in 24-hour format
-- **Revival Mastery** — Online Programming & Game Development Instructor,
+- **Revival Mastery** - Online Programming & Game Development Instructor,
   `JULY 2026 - PRESENT`, 7 CV bullets, Revival logo
-- **CODE_V** — Game Developer / Programmer, `JAN 2026 - AUG 2026`
-- **SharMi Inc** — Founder & CEO, `2025`, SharMi hexagon logo
-- **RATHERGAMES : HANUL** — Unity Junior Game Developer, `SEP 2024 - NOV 2025`
+- **CODE_V** - Game Developer / Programmer, `JAN 2026 - AUG 2026`
+- **SharMi Inc** - Founder & CEO, `2025`, SharMi hexagon logo
+- **RATHERGAMES : HANUL** - Unity Junior Game Developer, `SEP 2024 - NOV 2025`
 
 ### Command Center (`#setup`)
 - CPU: Intel i7-14700K (20 Cores / 28 Threads)
@@ -206,10 +206,10 @@ Previous known-good commit before this session: `ddcd554`
 1. **Node.js version is deprecated over time.** When a new project is created, verify
    **Settings → Build and Deployment → Node.js Version** (not the *General* tab).
 2. If the dropdown is hard to find or the project is static, pin it in `package.json`:
-   `"engines": { "node": "26.x" }` — this overrides Project Settings.
+   `"engines": { "node": "26.x" }` - this overrides Project Settings.
 3. A 3–4 second failed build almost always means a **pre-build environment check**
    (Node version, install command, missing repo access), not your code.
-4. `vercel.json` in this repo only sets cache headers — it does not control Node version.
+4. `vercel.json` in this repo only sets cache headers - it does not control Node version.
 5. Always confirm with `curl` against the production domain; a "Ready" status with stale
    files would mean the deployment isn't the one serving the domain.
 
