@@ -5,6 +5,7 @@
 /* ---------- Tablet (≤ 1024px) ---------- */
 @media (max-width: 1024px) {
   .hero__inner { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 40px; }
+  .hero__name-row { justify-content: center; }
   .hero__pitch { margin-left: auto; margin-right: auto; }
   .hero__cta, .hero__socials { justify-content: center; }
   .hero__photo .chip--exp { left: 0; }
